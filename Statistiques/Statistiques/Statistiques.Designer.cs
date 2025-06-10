@@ -37,19 +37,20 @@
             this.cboCaserne = new System.Windows.Forms.ComboBox();
             this.flpCategories = new System.Windows.Forms.FlowLayoutPanel();
             this.pnlInterCaserne = new System.Windows.Forms.Panel();
-            this.btnInterCaserne = new System.Windows.Forms.Button();
-            this.dgvInterParSinistre = new System.Windows.Forms.DataGridView();
-            this.lblInterParSinistre = new System.Windows.Forms.Label();
-            this.lblHabiSol = new System.Windows.Forms.Label();
-            this.lblHabiSolVal = new System.Windows.Forms.Label();
             this.lblPompierHabilitation = new System.Windows.Forms.Label();
             this.dgvPompierHabilitation = new System.Windows.Forms.DataGridView();
+            this.lblHabiSolVal = new System.Windows.Forms.Label();
+            this.lblHabiSol = new System.Windows.Forms.Label();
+            this.lblInterParSinistre = new System.Windows.Forms.Label();
+            this.dgvInterParSinistre = new System.Windows.Forms.DataGridView();
+            this.btnInterCaserne = new System.Windows.Forms.Button();
+            this.lblStats = new System.Windows.Forms.Label();
             this.pnlParCaserne.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgwDureeEngins)).BeginInit();
             this.flpCategories.SuspendLayout();
             this.pnlInterCaserne.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvInterParSinistre)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvPompierHabilitation)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvInterParSinistre)).BeginInit();
             this.SuspendLayout();
             // 
             // btnParCaserne
@@ -57,7 +58,7 @@
             this.btnParCaserne.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnParCaserne.Location = new System.Drawing.Point(0, 0);
             this.btnParCaserne.Name = "btnParCaserne";
-            this.btnParCaserne.Size = new System.Drawing.Size(645, 33);
+            this.btnParCaserne.Size = new System.Drawing.Size(767, 33);
             this.btnParCaserne.TabIndex = 0;
             this.btnParCaserne.Tag = "open";
             this.btnParCaserne.Text = "Statistiques par Caserne                  ▼";
@@ -66,7 +67,7 @@
             // 
             // pnlParCaserne
             // 
-            this.pnlParCaserne.BackColor = System.Drawing.Color.DarkSeaGreen;
+            this.pnlParCaserne.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(239)))), ((int)(((byte)(180)))), ((int)(((byte)(149)))));
             this.pnlParCaserne.Controls.Add(this.lblDureeEngins);
             this.pnlParCaserne.Controls.Add(this.dgwDureeEngins);
             this.pnlParCaserne.Controls.Add(this.lblEnginPlusUtilise);
@@ -75,7 +76,7 @@
             this.pnlParCaserne.Controls.Add(this.btnParCaserne);
             this.pnlParCaserne.Location = new System.Drawing.Point(3, 3);
             this.pnlParCaserne.Name = "pnlParCaserne";
-            this.pnlParCaserne.Size = new System.Drawing.Size(645, 372);
+            this.pnlParCaserne.Size = new System.Drawing.Size(767, 548);
             this.pnlParCaserne.TabIndex = 2;
             // 
             // lblDureeEngins
@@ -100,7 +101,7 @@
             this.dgwDureeEngins.Name = "dgwDureeEngins";
             this.dgwDureeEngins.RowHeadersWidth = 51;
             this.dgwDureeEngins.RowTemplate.Height = 24;
-            this.dgwDureeEngins.Size = new System.Drawing.Size(469, 147);
+            this.dgwDureeEngins.Size = new System.Drawing.Size(713, 321);
             this.dgwDureeEngins.TabIndex = 4;
             // 
             // lblEnginPlusUtilise
@@ -139,15 +140,15 @@
             this.flpCategories.Controls.Add(this.pnlParCaserne);
             this.flpCategories.Controls.Add(this.pnlInterCaserne);
             this.flpCategories.FlowDirection = System.Windows.Forms.FlowDirection.TopDown;
-            this.flpCategories.Location = new System.Drawing.Point(56, 64);
+            this.flpCategories.Location = new System.Drawing.Point(3, 57);
             this.flpCategories.Name = "flpCategories";
-            this.flpCategories.Size = new System.Drawing.Size(672, 470);
+            this.flpCategories.Size = new System.Drawing.Size(800, 497);
             this.flpCategories.TabIndex = 3;
             this.flpCategories.WrapContents = false;
             // 
             // pnlInterCaserne
             // 
-            this.pnlInterCaserne.BackColor = System.Drawing.Color.DarkSeaGreen;
+            this.pnlInterCaserne.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(239)))), ((int)(((byte)(180)))), ((int)(((byte)(149)))));
             this.pnlInterCaserne.Controls.Add(this.lblPompierHabilitation);
             this.pnlInterCaserne.Controls.Add(this.dgvPompierHabilitation);
             this.pnlInterCaserne.Controls.Add(this.lblHabiSolVal);
@@ -155,68 +156,10 @@
             this.pnlInterCaserne.Controls.Add(this.lblInterParSinistre);
             this.pnlInterCaserne.Controls.Add(this.dgvInterParSinistre);
             this.pnlInterCaserne.Controls.Add(this.btnInterCaserne);
-            this.pnlInterCaserne.Location = new System.Drawing.Point(3, 381);
+            this.pnlInterCaserne.Location = new System.Drawing.Point(3, 557);
             this.pnlInterCaserne.Name = "pnlInterCaserne";
-            this.pnlInterCaserne.Size = new System.Drawing.Size(645, 760);
+            this.pnlInterCaserne.Size = new System.Drawing.Size(767, 777);
             this.pnlInterCaserne.TabIndex = 3;
-            // 
-            // btnInterCaserne
-            // 
-            this.btnInterCaserne.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnInterCaserne.Location = new System.Drawing.Point(0, 0);
-            this.btnInterCaserne.Name = "btnInterCaserne";
-            this.btnInterCaserne.Size = new System.Drawing.Size(645, 33);
-            this.btnInterCaserne.TabIndex = 0;
-            this.btnInterCaserne.Tag = "open";
-            this.btnInterCaserne.Text = "Statistiques inter-Caserne                  ▼";
-            this.btnInterCaserne.UseVisualStyleBackColor = true;
-            this.btnInterCaserne.Click += new System.EventHandler(this.btnInterCaserne_Click);
-            // 
-            // dgvInterParSinistre
-            // 
-            this.dgvInterParSinistre.AllowUserToAddRows = false;
-            this.dgvInterParSinistre.AllowUserToDeleteRows = false;
-            this.dgvInterParSinistre.AllowUserToResizeRows = false;
-            this.dgvInterParSinistre.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvInterParSinistre.Cursor = System.Windows.Forms.Cursors.Arrow;
-            this.dgvInterParSinistre.EditMode = System.Windows.Forms.DataGridViewEditMode.EditProgrammatically;
-            this.dgvInterParSinistre.Location = new System.Drawing.Point(30, 98);
-            this.dgvInterParSinistre.Name = "dgvInterParSinistre";
-            this.dgvInterParSinistre.RowHeadersWidth = 51;
-            this.dgvInterParSinistre.RowTemplate.Height = 24;
-            this.dgvInterParSinistre.RowTemplate.ReadOnly = true;
-            this.dgvInterParSinistre.Size = new System.Drawing.Size(469, 147);
-            this.dgvInterParSinistre.TabIndex = 6;
-            // 
-            // lblInterParSinistre
-            // 
-            this.lblInterParSinistre.AutoSize = true;
-            this.lblInterParSinistre.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblInterParSinistre.Location = new System.Drawing.Point(22, 53);
-            this.lblInterParSinistre.Name = "lblInterParSinistre";
-            this.lblInterParSinistre.Size = new System.Drawing.Size(310, 25);
-            this.lblInterParSinistre.TabIndex = 6;
-            this.lblInterParSinistre.Text = "Nombre d\'interventions par sinistre";
-            // 
-            // lblHabiSol
-            // 
-            this.lblHabiSol.AutoSize = true;
-            this.lblHabiSol.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblHabiSol.Location = new System.Drawing.Point(22, 267);
-            this.lblHabiSol.Name = "lblHabiSol";
-            this.lblHabiSol.Size = new System.Drawing.Size(369, 25);
-            this.lblHabiSol.TabIndex = 7;
-            this.lblHabiSol.Text = "Les habilitations les plus sollicitées sont : ";
-            // 
-            // lblHabiSolVal
-            // 
-            this.lblHabiSolVal.AutoSize = true;
-            this.lblHabiSolVal.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblHabiSolVal.Location = new System.Drawing.Point(45, 306);
-            this.lblHabiSolVal.Name = "lblHabiSolVal";
-            this.lblHabiSolVal.Size = new System.Drawing.Size(163, 25);
-            this.lblHabiSolVal.TabIndex = 8;
-            this.lblHabiSolVal.Text = "HABILITATIONS";
             // 
             // lblPompierHabilitation
             // 
@@ -244,24 +187,95 @@
             this.dgvPompierHabilitation.Size = new System.Drawing.Size(469, 286);
             this.dgvPompierHabilitation.TabIndex = 10;
             // 
+            // lblHabiSolVal
+            // 
+            this.lblHabiSolVal.AutoSize = true;
+            this.lblHabiSolVal.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblHabiSolVal.Location = new System.Drawing.Point(45, 306);
+            this.lblHabiSolVal.Name = "lblHabiSolVal";
+            this.lblHabiSolVal.Size = new System.Drawing.Size(163, 25);
+            this.lblHabiSolVal.TabIndex = 8;
+            this.lblHabiSolVal.Text = "HABILITATIONS";
+            // 
+            // lblHabiSol
+            // 
+            this.lblHabiSol.AutoSize = true;
+            this.lblHabiSol.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblHabiSol.Location = new System.Drawing.Point(22, 267);
+            this.lblHabiSol.Name = "lblHabiSol";
+            this.lblHabiSol.Size = new System.Drawing.Size(369, 25);
+            this.lblHabiSol.TabIndex = 7;
+            this.lblHabiSol.Text = "Les habilitations les plus sollicitées sont : ";
+            // 
+            // lblInterParSinistre
+            // 
+            this.lblInterParSinistre.AutoSize = true;
+            this.lblInterParSinistre.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblInterParSinistre.Location = new System.Drawing.Point(22, 53);
+            this.lblInterParSinistre.Name = "lblInterParSinistre";
+            this.lblInterParSinistre.Size = new System.Drawing.Size(310, 25);
+            this.lblInterParSinistre.TabIndex = 6;
+            this.lblInterParSinistre.Text = "Nombre d\'interventions par sinistre";
+            // 
+            // dgvInterParSinistre
+            // 
+            this.dgvInterParSinistre.AllowUserToAddRows = false;
+            this.dgvInterParSinistre.AllowUserToDeleteRows = false;
+            this.dgvInterParSinistre.AllowUserToResizeRows = false;
+            this.dgvInterParSinistre.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvInterParSinistre.Cursor = System.Windows.Forms.Cursors.Arrow;
+            this.dgvInterParSinistre.EditMode = System.Windows.Forms.DataGridViewEditMode.EditProgrammatically;
+            this.dgvInterParSinistre.Location = new System.Drawing.Point(30, 98);
+            this.dgvInterParSinistre.Name = "dgvInterParSinistre";
+            this.dgvInterParSinistre.RowHeadersWidth = 51;
+            this.dgvInterParSinistre.RowTemplate.Height = 24;
+            this.dgvInterParSinistre.RowTemplate.ReadOnly = true;
+            this.dgvInterParSinistre.Size = new System.Drawing.Size(469, 147);
+            this.dgvInterParSinistre.TabIndex = 6;
+            // 
+            // btnInterCaserne
+            // 
+            this.btnInterCaserne.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnInterCaserne.Location = new System.Drawing.Point(0, 0);
+            this.btnInterCaserne.Name = "btnInterCaserne";
+            this.btnInterCaserne.Size = new System.Drawing.Size(767, 33);
+            this.btnInterCaserne.TabIndex = 0;
+            this.btnInterCaserne.Tag = "open";
+            this.btnInterCaserne.Text = "Statistiques inter-Caserne                  ▼";
+            this.btnInterCaserne.UseVisualStyleBackColor = true;
+            this.btnInterCaserne.Click += new System.EventHandler(this.btnInterCaserne_Click);
+            // 
+            // lblStats
+            // 
+            this.lblStats.AutoSize = true;
+            this.lblStats.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.lblStats.Location = new System.Drawing.Point(312, 15);
+            this.lblStats.Name = "lblStats";
+            this.lblStats.Size = new System.Drawing.Size(149, 29);
+            this.lblStats.TabIndex = 0;
+            this.lblStats.Text = "Statistiques";
+            // 
             // uscStats
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.LightGreen;
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(239)))), ((int)(((byte)(149)))), ((int)(((byte)(149)))));
+            this.Controls.Add(this.lblStats);
             this.Controls.Add(this.flpCategories);
             this.Name = "uscStats";
             this.Size = new System.Drawing.Size(803, 554);
             this.Load += new System.EventHandler(this.uscStats_Load);
+            this.SizeChanged += new System.EventHandler(this.uscStats_SizeChanged);
             this.pnlParCaserne.ResumeLayout(false);
             this.pnlParCaserne.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgwDureeEngins)).EndInit();
             this.flpCategories.ResumeLayout(false);
             this.pnlInterCaserne.ResumeLayout(false);
             this.pnlInterCaserne.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvInterParSinistre)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvPompierHabilitation)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvInterParSinistre)).EndInit();
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 
@@ -283,5 +297,6 @@
         private System.Windows.Forms.Label lblHabiSol;
         private System.Windows.Forms.Label lblPompierHabilitation;
         private System.Windows.Forms.DataGridView dgvPompierHabilitation;
+        private System.Windows.Forms.Label lblStats;
     }
 }

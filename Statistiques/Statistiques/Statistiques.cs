@@ -10,6 +10,7 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using Pinpon;
 using System.Net;
+using System.Windows.Forms.DataVisualization.Charting;
 //using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace Statistiques
@@ -23,12 +24,11 @@ namespace Statistiques
             InitializeComponent();
             dgwDureeEngins.Columns.Add("idEngin", "ID Engin");
             dgwDureeEngins.Columns.Add("duree", "Durée d'utilisation");
-            /*connec = Connexion.Connec;
-            Connexion.FermerConnexion();*/
         }
 
         private void uscStats_Load(object sender, EventArgs e)
         {
+            uscStats_SizeChanged(sender, e);
             try
             {
                 connec = Connexion.Connec;
@@ -124,10 +124,9 @@ namespace Statistiques
                 MessageBox.Show(erreur.GetType().ToString());
             }
             cboCaserne.SelectedIndex = 0;
-            
         }
 
-        private void MenuDeroulant(object sender,Panel P,String T)
+        private void MenuDeroulant(object sender,Panel P,String T,int hauteur)
         {
             if (((Button)sender).Tag.ToString() == "open")
             {
@@ -139,17 +138,17 @@ namespace Statistiques
             {
                 ((Button)sender).Text = T + "                 ▼";
                 ((Button)sender).Tag = "open";
-                P.Height = 400;
+                P.Height = hauteur;
             }
         }
         private void btnParCaserne_Click(object sender, EventArgs e)
         {
-            MenuDeroulant(sender, pnlParCaserne, "Statistiques par Caserne");
+            MenuDeroulant(sender, pnlParCaserne, "Statistiques par Caserne",450);
         }
 
         private void btnInterCaserne_Click(object sender, EventArgs e)
         {
-            MenuDeroulant(sender, pnlInterCaserne, "Statistiques inter-Caserne");
+            MenuDeroulant(sender, pnlInterCaserne, "Statistiques inter-Caserne", 650);
         }
 
         private void cboCaserne_SelectedIndexChanged(object sender, EventArgs e)
@@ -233,7 +232,7 @@ namespace Statistiques
                         duree = dr2["duree_utilisation"].ToString();
                     }
                     string idEngin = idCaserneEngin + "-" + typeEngin + "-" + numero;
-                    
+
                     dgwDureeEngins.Rows.Add(idEngin, duree);
                 }
                 dr.Close();
@@ -252,6 +251,11 @@ namespace Statistiques
                 MessageBox.Show(erreur.GetType().ToString());
             }
             connec = Connexion.Connec;
+        }
+
+        private void uscStats_SizeChanged(object sender, EventArgs e)
+        {
+            lblStats.Left= (this.Width-lblStats.Width)/2;
         }
     }
 }
